@@ -1,0 +1,16 @@
+nerdfont: true
+mode: session
+
+windows: 
+  - name: home
+    panes:
+      - command: workmux dashboard
+  - name: agent
+    panes:
+      - command: pi
+        focus: true
+      - command: clear
+        split: horizontal
+  - name: git
+    panes:
+      - command: lazygit

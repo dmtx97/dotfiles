@@ -23,9 +23,6 @@ keymap("x", "ga", "<Plug>(EasyAlign)", opts)
 keymap("n", "<C-Left>", ":tabprevious<CR>", opts)
 keymap("n", "<C-Right>", ":tabnext<CR>", opts)
 
--- Lazygit
-keymap("n", "<leader>gg", ":LazyGit<CR>", opts)
-
 -- Center screen when going up/down page
 keymap("n", "<C-d>", "<C-d>zz", opts)
 keymap("n", "<C-u>", "<C-u>zz", opts)
@@ -36,7 +33,7 @@ keymap('n', '<leader>fg', builtin.live_grep, opts)
 keymap('n', '<leader>fb', builtin.buffers, opts)
 keymap('n', '<leader>fh', builtin.help_tags, opts)
 
--- Show Diagnostics
-keymap('n', '<leader>cd', vim.diagnostic.open_float, opts) -- Line Diagnostics
--- keymap('n', ']d', vim.diagnostic.open_float, opts) -- Line Diagnostics
+-- Show Diagnostics 
+-- Line Diagnostics
+keymap('n', '<leader>cd', vim.diagnostic.open_float, opts)
 

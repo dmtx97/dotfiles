@@ -1,6 +1,11 @@
 vim.opt.shortmess:append "c"
-vim.cmd('colorscheme challenger_deep')
-vim.diagnostic.open_float()
+vim.diagnostic.config({
+	jump = {
+		on_jump = function(_, bufnr)
+			vim.diagnostic.open_float({ bufnr = bufnr, scope = 'line', focus = false })
+		end,
+	},
+})
 
 local options = {
 	number         = true,
