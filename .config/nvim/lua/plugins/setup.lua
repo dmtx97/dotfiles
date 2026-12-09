@@ -1,5 +1,7 @@
 vim.cmd.colorscheme('challenger_deep')
 
+require('ranger-nvim').setup({ replace_netrw = true })
+
 require('lualine').setup({
 	options = {
 		theme = 'challenger_deep',

@@ -1,6 +1,7 @@
 local opts = { noremap = true, silent = true }
 local keymap = vim.keymap.set
 local builtin = require('telescope.builtin')
+local ranger = require('ranger-nvim')
 
 -- Window Navigation
 keymap("n", "<C-h>", "<C-w>h", opts)
@@ -32,6 +33,9 @@ keymap('n', '<leader>ff', builtin.find_files, opts)
 keymap('n', '<leader>fg', builtin.live_grep, opts)
 keymap('n', '<leader>fb', builtin.buffers, opts)
 keymap('n', '<leader>fh', builtin.help_tags, opts)
+
+-- Ranger
+keymap('n', '<leader>ef', ranger.open, opts)
 
 -- Show Diagnostics 
 -- Line Diagnostics

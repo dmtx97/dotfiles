@@ -30,9 +30,8 @@ local options = {
 }
 
 local globals = {
-	loaded_netrwPlugin = 1,
-	loaded             = 1,
-	mapleader          = ' '
+	loaded    = 1,
+	mapleader = ' '
 }
 
 for key, value in pairs(options) do

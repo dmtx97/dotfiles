@@ -3,6 +3,7 @@ if status is-interactive
 end
 
 set -gx FZF_CTRL_T_OPTS "--reverse --preview 'cat {}'"
+set -gx EDITOR nvim
 
 pyenv init - fish | source
 

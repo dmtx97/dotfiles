@@ -34,6 +34,8 @@ packer.startup(function(use)
 		requires = 'nvim-lua/plenary.nvim',
 	}
 
+	use "kelly-lin/ranger.nvim"
+
 	-- Editing
 	use 'junegunn/vim-easy-align'
 	use 'lervag/vimtex'
@@ -52,6 +54,15 @@ packer.startup(function(use)
 		},
 	}
 end)
+
+vim.api.nvim_create_autocmd('BufWritePost', {
+	group = vim.api.nvim_create_augroup('PackerSyncOnSave', { clear = true }),
+	pattern = vim.fn.stdpath('config') .. '/lua/plugins.lua',
+	callback = function(event)
+		dofile(event.match)
+		packer.sync()
+	end,
+})
 
 if bootstrap then
 	packer.sync()
