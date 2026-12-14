@@ -1,0 +1,7 @@
+gui:
+  showFileTree: false
+  theme:
+    selectedLineBgColor:
+      - reverse
+    selectedRangeBgColor:
+      - reverse
