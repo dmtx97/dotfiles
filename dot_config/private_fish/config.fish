@@ -4,5 +4,8 @@ end
 
 set -gx EDITOR nvim
 
+# Set up fzf key bindings
+fzf --fish | source
+
 # Pi
 fish_add_path "/home/daniel/.pi/agent/bin"

@@ -86,7 +86,7 @@ require('yazi').setup({ open_for_directories = true })
 
 require('lualine').setup({
 	options = {
-		theme = 'challenger_deep',
+		theme = 'catppuccin-mocha',
 		section_separators = { left = '', right = '' },
 		component_separators = { left = '', right = '' },
 	},
