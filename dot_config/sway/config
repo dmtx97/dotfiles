@@ -200,7 +200,9 @@ mode "resize" {
     bindsym Return mode "default"
     bindsym Escape mode "default"
 }
+
 bindsym $mod+r mode "resize"
+
 #
 # Utilities:
 #
@@ -221,8 +223,8 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
-    # Special key to take a screenshot with grim
-    bindsym Print exec grim
+    # Show the Fuzzel screen capture menu
+    bindsym --release Print exec "$HOME/.config/sway/screenshot.sh"
 
 #
 # Run blueman applet on startup

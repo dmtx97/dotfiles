@@ -9,3 +9,4 @@ fzf --fish | source
 
 # Pi
 fish_add_path "/home/daniel/.pi/agent/bin"
+fish_add_path --path --append "$HOME/.local/bin"
