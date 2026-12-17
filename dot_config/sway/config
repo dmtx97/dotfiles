@@ -227,9 +227,10 @@ bindsym $mod+r mode "resize"
     bindsym --release Print exec "$HOME/.config/sway/screenshot.sh"
 
 #
-# Run blueman applet on startup
+# Start Bluetooth applet and notifications
 #
 exec blueman-applet
+exec dunst
 
 #
 # Status Bar:
